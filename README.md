@@ -57,7 +57,7 @@ Your files never leave your network.
 
 ### Option 1: use the ready-made program (no Python needed)
 
-1. Download **[`release/Linkuu.exe`](release/Linkuu.exe)**.
+1. Download **[`Linkuu.exe`](https://github.com/sempai-lab/linkuu/releases/latest/download/Linkuu.exe)** from the [latest release](https://github.com/sempai-lab/linkuu/releases/latest).
 2. Double-click it. Windows SmartScreen may warn because the file is not code-signed:
    click **More info → Run anyway**.
 3. Choose a folder or drive and press **▶ Start sharing**.
