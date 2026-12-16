@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller temp output (release/ is kept on purpose: it holds the latest Linkuu.exe)
+build/
+dist/
+*.spec
+
+# Runtime data (settings, logs) - never commit
+Linkuu_data/
+LANShare_data/
+
+# OS / editors
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
